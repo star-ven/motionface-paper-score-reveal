@@ -82,7 +82,7 @@ export function PaperScoreReveal() {
           fontSize: 82, color: '#a02739', clipPath: 'inset(0 '+interpolate(seconds, [.16,.77],[100,0],{...clamp,easing: fastOut})+'% 0 0)'}}>Long link testing</div>
       </AbsoluteFill>
       <AbsoluteFill style={{opacity: chartAlpha, translate: `0px ${1120-slide}px`}}>
-        <Ornament left="-10%" top="56%" width="38%" blur={2.1}/>
+        <Ornament left="-15%" top="56%" width="34%" blur={2.1}/>
         <Ornament left="-12%" top="26%" width="31%" blur={5.1} opacity={.42}/>
         <Ornament left="86%" top="30%" width="42%" mirror blur={8} opacity={.53}/>
         <Ornament left="80%" top="69%" width="33%" mirror blur={3.1} opacity={.82}/>
@@ -127,7 +127,7 @@ export function EpisodeFees() {
                 <div key={brand} style={{position: 'relative', height: 90, display: 'grid', gridTemplateColumns: '1fr 236px 210px', alignItems: 'center',
                   borderBottom: '1px solid #392c2351', opacity: rise, translate: `0px ${(1-rise)*12}px`,
                 }}>
-                  <div style={{position: 'absolute', left: 381, top: 20, width: 211, height: 52, opacity: mark * .83, background: '#efb526', clipPath: `polygon(0 3%, ${mark*100}% 0%, ${mark*100}% 100%, 0 92%)`}}/>
+                  <div style={{position: 'absolute', left: 347, top: 20, width: 218, height: 52, opacity: mark * .83, background: '#efb526', clipPath: `polygon(0 3%, ${mark*100}% 0%, ${mark*100}% 100%, 0 92%)`}}/>
                   <div style={{fontSize: 36, fontWeight: 840}}>{brand}</div>
                   <div style={{position: 'relative', fontSize: 38, fontWeight: 820, fontVariantNumeric: 'tabular-nums'}}>{value}</div>
                   <div style={{fontSize: 26, lineHeight: 1.12, color: '#433e36'}}>{unit}</div>
